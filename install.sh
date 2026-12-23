@@ -134,6 +134,14 @@ link_agent_ecosystem() {
   fi
 }
 
+link_tern_config() {
+  if [ -f "$DOTFILES_DIR/tern/.config/tern/settings.json" ]; then
+    mkdir -p "$HOME/.config/tern"
+    ln -sfn "$DOTFILES_DIR/tern/.config/tern/settings.json" "$HOME/.config/tern/settings.json"
+    echo "  symlinking ~/.config/tern/settings.json"
+  fi
+}
+
 
 install_packages() {
   echo "==> Installing system packages..."
@@ -170,6 +178,7 @@ main() {
   link_shell_files
   link_omp_files
   link_agent_ecosystem
+  link_tern_config
 
 
   # Re-apply current Omarchy theme if present

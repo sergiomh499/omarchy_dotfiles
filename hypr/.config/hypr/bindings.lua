@@ -34,3 +34,16 @@ if o.dictation_installed and o.dictation_installed() then
   o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
   o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
 end
+
+-- Tern Omarchy plugin: unified pane/window navigation and Super+C/V fix on Tern windows.
+do
+  local tern_nav_path = os.getenv("HOME") .. "/.config/tern/plugins/omarchy/hypr/tern-nav.lua"
+  local f = io.open(tern_nav_path, "r")
+  if f then
+    f:close()
+    dofile(tern_nav_path)
+  end
+end
+
+-- Tern quick terminal (Linux has no built-in global hotkey).
+o.bind("SUPER + SHIFT + T", "Tern quick terminal", "/home/sergi/.local/bin/tern quick")

@@ -1,0 +1,90 @@
+{
+  "theme": "System",
+  "theme_dark": "obsidian",
+  "layout": "Rail",
+  "tabs": "Vertical",
+  "widgets": [
+    {
+      "id": "agents"
+    },
+    {
+      "id": "cwd"
+    },
+    {
+      "id": "git"
+    },
+    {
+      "id": "version"
+    },
+    {
+      "id": "spacer"
+    },
+    {
+      "id": "agent-quota/agy"
+    },
+    {
+      "id": "agent-quota/opencode-go"
+    },
+    {
+      "id": "spacer"
+    },
+    {
+      "id": "cpu"
+    },
+    {
+      "id": "memory"
+    },
+    {
+      "id": "gpu"
+    },
+    {
+      "id": "disk"
+    },
+    {
+      "id": "network"
+    },
+    {
+      "id": "load"
+    }
+  ],
+  "hibernate": {
+    "enabled": false
+  },
+  "agents": {
+    "auto_acp": true,
+    "custom": [
+      {
+        "id": "opencode",
+        "name": "OpenCode",
+        "command": "/usr/bin/opencode",
+        "args": [
+          "acp"
+        ],
+        "env": {}
+      },
+      {
+        "id": "hermes",
+        "name": "Hermes",
+        "command": "/home/sergi/.local/bin/hermes-acp",
+        "args": [],
+        "env": {}
+      },
+      {
+        "id": "vibe",
+        "name": "Mistral Vibe",
+        "command": "/home/sergi/.local/bin/vibe-acp",
+        "args": [],
+        "env": {}
+      }
+    ],
+    "notify_turn_finished": true,
+    "show_claude_thinking": true,
+    "notify_needs_attention": true,
+    "live_activity": true
+  },
+  "keybinds": {
+    "ctrl+alt+w": "plugin.worktree-sessions.switch"
+  },
+  "new_blocks": "Shell",
+  "agent_placement": "split"
+}
