@@ -39,7 +39,7 @@
     }
   ],
   "hibernate": {
-    "enabled": false
+    "enabled": true
   },
   "agents": {
     "auto_acp": true,
