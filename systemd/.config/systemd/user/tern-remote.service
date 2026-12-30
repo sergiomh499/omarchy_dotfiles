@@ -14,7 +14,7 @@ StartLimitBurst=10
 # Tern itself is the main process (never wrap it in sudo or a shell): a
 # stop signals it, and it closes its sockets and exits.
 Type=exec
-ExecStart=/home/sergi/.local/share/tern/build/tern remote serve --user --state-dir /home/sergi/.config/tern
+ExecStart=/home/sergi/.local/share/tern/build/tern remote serve --user --state-dir /home/sergi/.config/tern --relay none
 Restart=on-failure
 RestartSec=2
 # Bad arguments (exit status 2) do not fix themselves by restarting.
