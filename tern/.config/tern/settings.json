@@ -20,9 +20,6 @@
       "id": "spacer"
     },
     {
-      "id": "agent-quota/agy"
-    },
-    {
       "id": "agent-quota/opencode-go"
     },
     {
@@ -66,13 +63,6 @@
         "id": "hermes",
         "name": "Hermes",
         "command": "/home/sergi/.local/bin/hermes-acp",
-        "args": [],
-        "env": {}
-      },
-      {
-        "id": "vibe",
-        "name": "Mistral Vibe",
-        "command": "/home/sergi/.local/bin/vibe-acp",
         "args": [],
         "env": {}
       }
